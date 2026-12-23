@@ -8,7 +8,7 @@
 
 **Engineering meets imagination.**
 
-[Portfolio](https://msali.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mshahwaiz-ali/)
+[Portfolio](https://msali.figyn.com) · [LinkedIn](https://www.linkedin.com/in/mshahwaiz-ali/)
 
 </div>
 
@@ -35,7 +35,7 @@ I build at the intersection of software, business systems, intelligence and inte
 | **Nebula Stack** | Containerized application architecture and automated delivery workflows. |
 | **Personal portfolio** | Interactive web experiences and evidence-led engineering case studies. |
 
-Explore the [portfolio](https://msali.vercel.app) for project context, engineering decisions and implementation status. Selected systems are under active development or validation; descriptions are not claims of production deployment.
+Explore the [portfolio](https://msali.figyn.com) for project context, engineering decisions and implementation status. Selected systems are under active development or validation; descriptions are not claims of production deployment.
 
 ## Technologies
 
