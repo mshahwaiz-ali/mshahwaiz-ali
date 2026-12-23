@@ -1,16 +1,60 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**mshahwaiz-ali/mshahwaiz-ali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Muhammad Shahwaiz Ali
 
-Here are some ideas to get you started:
+**Creative Technology & Engineering**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Multidisciplinary developer & product builder*
+
+**Engineering meets imagination.**
+
+[Portfolio](https://msali.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mshahwaiz-ali/)
+
+</div>
+
+I build at the intersection of software, business systems, intelligence and interactive digital experiences. My work connects thoughtful interfaces with the engineering behind them — from product design and application development to data, infrastructure and delivery.
+
+## What I work on
+
+| Discipline | Focus |
+| :--- | :--- |
+| Software & product engineering | Web and mobile applications, backend services, APIs and full-stack products |
+| Creative technology | Interactive experiences, motion, interface design and experimental web development |
+| Enterprise & business systems | ERP, POS, inventory, finance, distribution and workflow automation |
+| AI & intelligent systems | LLM integration, contextual assistants and evidence-grounded business workflows |
+| Data engineering | Relational databases, data integrity, operational reporting and integrations |
+| Cloud & DevOps | Linux, containers, infrastructure and repeatable application delivery |
+
+## Selected engineering work
+
+| Project | Engineering focus |
+| :--- | :--- |
+| **Axora** | Motorcycle and parts ERP, serialized inventory and multi-company sales. |
+| **Avenor** | Configurable retail ERP and POS with integrated inventory, finance, guidance and AI. |
+| **Zimmo** | Distribution workflows connecting dispatch, collections and depot operations. |
+| **Nebula Stack** | Containerized application architecture and automated delivery workflows. |
+| **Personal portfolio** | Interactive web experiences and evidence-led engineering case studies. |
+
+Explore the [portfolio](https://msali.vercel.app) for project context, engineering decisions and implementation status. Selected systems are under active development or validation; descriptions are not claims of production deployment.
+
+## Technologies
+
+**Languages:** Python · JavaScript · TypeScript · SQL
+
+**Applications:** Frappe · ERPNext · Flask · Vue · Astro
+
+**Data:** PostgreSQL · MariaDB · Redis
+
+**Infrastructure:** Linux · Docker · Nginx · AWS · GitHub
+
+**Intelligence:** LLM APIs · AI integration · Context-aware assistants
+
+## An engineering mindset
+
+Understand the problem. Design with intent. Build for maintainability. Protect data and business integrity. Verify the result before calling it complete.
+
+I approach technology as a connected discipline, from research and discovery through implementation, delivery and continuous improvement.
+
+---
+
+<sub>Selected proprietary repositories remain private. This profile presents project context and capabilities without exposing protected source code or internal business data.</sub>
