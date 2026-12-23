@@ -12,6 +12,9 @@
 
 </div>
 
+> [!IMPORTANT]
+> **Most of my engineering work is private.** As of December 2026, **19 of my 24 repositories** are private to protect proprietary source code, intellectual property and confidential business information. The public repositories represent only a fraction of my work. Explore my [portfolio](https://msali.figyn.com) for a broader view of my projects and capabilities.
+
 I build at the intersection of software, business systems, intelligence and interactive digital experiences. My work connects thoughtful interfaces with the engineering behind them — from product design and application development to data, infrastructure and delivery.
 
 ## What I work on
@@ -55,6 +58,3 @@ Understand the problem. Design with intent. Build for maintainability. Protect d
 
 I approach technology as a connected discipline, from research and discovery through implementation, delivery and continuous improvement.
 
----
-
-<sub>Selected proprietary repositories remain private. This profile presents project context and capabilities without exposing protected source code or internal business data.</sub>
